@@ -1,6 +1,6 @@
 # 🦋 Butterfly Earth
 
-**Butterfly Earth** is a React.js web application built with Create React App.  
+**Butterfly Earth** is a React.js web application built with Vite.
 It is designed to be a responsive, interactive front-end experience — currently in **beta** development and hosted at https://butterfly-earth-beta.vercel.app/.
 
 
@@ -24,14 +24,12 @@ Try the live version:
 
 ---
 
-### Prerequisites
+### Development
 
+Use Node.js 22.12+ or 24 LTS and npm. Install the versions in the root `package-lock.json` with `npm ci`.
 
-```bash
-# Node.js (recommended v16+)
-node -v
-
-# NPM or Yarn
-npm -v
-# or
-yarn -v
+- `npm start` runs the development server on port 3000.
+- `npm test` checks TypeScript and builds the site.
+- `npm run build` writes the production app to `build/`.
+- `npm run preview` serves that build locally.
+- `npm audit` checks the full dependency tree, including development tools.
